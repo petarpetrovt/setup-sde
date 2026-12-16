@@ -16,12 +16,12 @@ See [action.yml](action.yml)
 
 ```YML
 - name: Setup SDE binaries
-  uses: petarpetrovt/setup-sde@v6.0
+  uses: petarpetrovt/setup-sde@v7.0
 ```
 
 ```YML
 - name: Setup SDE binaries
-  uses: petarpetrovt/setup-sde@v6.0
+  uses: petarpetrovt/setup-sde@v7.0
   with:
     environmentVariableName: MY_CUSTOM_NAME # default value is `SDE_PATH`
     sdeVersion: 10.17.0 # possible values: 10.17.0 (default), 10.13.1, 10.8.0, 9.58.0
