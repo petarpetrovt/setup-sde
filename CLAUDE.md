@@ -10,12 +10,12 @@ A GitHub Action that downloads and extracts Intel SDE (Software Development Emul
 
 ```bash
 npm install          # install dependencies
-npm run build        # compile index.ts → dist/index.js via ncc (bundles all deps)
+npm run build        # tsc: type-check + compile index.ts → lib/, then ncc bundles lib/index.js → dist/index.js
 npm run start        # run the action locally (reads INPUT_* env vars)
 npm run test <VAR>   # verify VAR env var points to a valid SDE directory with a working sde binary
 ```
 
-The build uses `@vercel/ncc` to produce a single bundled `dist/index.js`. **Always run `npm run build` before committing** — `action.yml` points to `dist/index.js`, not the TypeScript source.
+The build is two steps: `tsc` (TypeScript 7) type-checks and emits `lib/index.js` (gitignored), then `@vercel/ncc` bundles it with all deps into a single `dist/index.js`. ncc must not compile the `.ts` directly — TypeScript 7 is the native compiler with no JS API, which ncc's ts-loader requires. **Always run `npm run build` before committing** — `action.yml` points to `dist/index.js`, not the TypeScript source.
 
 To test the full flow locally:
 

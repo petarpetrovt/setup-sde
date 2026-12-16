@@ -6,7 +6,8 @@
     "strict": true,
     "noImplicitAny": true,
     "esModuleInterop": true,
-    "types": ["node"]
+    "types": ["node"],
+    "outDir": "lib"
   },
   "include": [
     "*.ts"
