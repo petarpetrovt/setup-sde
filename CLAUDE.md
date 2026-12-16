@@ -52,4 +52,4 @@ All logic lives in a single file: [index.ts](index.ts).
 
 ## Security policy
 
-[SECURITY.md](SECURITY.md)'s supported-versions table must always track the current major version from `package.json`'s `version` field (e.g. `version: "6.0.0"` → `6.x` supported, `< 6` unsupported). Update it whenever the major version bumps.
+[SECURITY.md](SECURITY.md)'s supported-versions table must always track the current major version from `package.json`'s `version` field (e.g. `version: "7.0.0"` → `7.x` supported, `< 7` unsupported). Update it whenever the major version bumps.
