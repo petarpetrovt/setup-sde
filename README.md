@@ -24,7 +24,7 @@ See [action.yml](action.yml)
   uses: petarpetrovt/setup-sde@v6.0
   with:
     environmentVariableName: MY_CUSTOM_NAME # default value is `SDE_PATH`
-    sdeVersion: 10.13.1 # possible values: 10.13.1 (default), 10.8.0, 9.58.0
+    sdeVersion: 10.17.0 # possible values: 10.17.0 (default), 10.13.1, 10.8.0, 9.58.0
 ```
 
 > Works only for windows and linux.

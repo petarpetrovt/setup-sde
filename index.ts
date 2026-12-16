@@ -7,8 +7,15 @@ import fs from 'fs';
 import crypto from 'crypto';
 
 const defaultEnvironmentVariableName: string = "SDE_PATH";
-const defaultSdeVersion: string = "10.13.1";
+const defaultSdeVersion: string = "10.17.0";
 const releases: Record<string, { date: string; sha256: Record<string, string>; }> = {
+    "10.17.0": {
+        date: "2026-12-02",
+        sha256: {
+            lin: "3E09681A4580A9385FB9446B949797AC2A36478AA0AF6486CCAB96481361035C",
+            win: "5A05E671BEE9FBC9FD834078D014FF63F97915E13EAB4D42AE8BA2C99DFE6F82",
+        },
+    },
     "10.13.1": {
         date: "2026-07-28",
         sha256: {
